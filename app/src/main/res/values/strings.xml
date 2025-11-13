@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">NeuroCode</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Привет, пустой фрагмент</string>
+    <string name="channel_name">NeuroCode канал</string>
+    <string name="channel_description">канал NeuroCode</string>
+    <string name="reminder_settings">Настройки напоминания</string>
+    <string name="delete">Удалить</string>
+    <string name="reminder_settings_big">НАСТРОЙКИ НАПОМИНАНИЯ</string>
+    <string name="medicine_reminder">NeuroCode</string>
+    <string name="edit_medicine_reminder">редактировать NeuroCode</string>
+    <string name="medicine_name">Название лекарства</string>
+    <string name="dosage">Дозировка</string>
+    <string name="hour">Час</string>
+    <string name="minute">Минута</string>
+    <string name="save">Сохранить</string>
+    <string name="twoDot">:</string>
+    <string name="medicine_reminder_small">NeuroCode</string>
+    <string name="medicine_name_small">Название лекарства</string>
+    <string name="twodot">:</string>
+    <string name="_07_00">07:00</string>
+    <string name="_2_dosage">2 Дозировка</string>
+    <string name="parol">Parol</string>
+    <string name="delete_medicine_reminder">Удалить напоминание о приеме лекарств</string>
+    <string name="delete_p">Вы уверены, что хотите удалить его? После удаления вы больше не сможете получить доступ к удаленным сигналам!</string>
+    <string name="cancel">Отмена</string>
+    <string name="maybe_dosage">Дозировка %1$s</string>
+    <string name="medicine_reminder_deleted">Напоминание о приеме лекарств удалено!</string>
+    <string name="please_fill_in_all_fields">Пожалуйста, заполните все поля!</string>
+    <string name="please_enter_a_valid_hour">Пожалуйста, укажите действительный час (0-23)</string>
+    <string name="please_enter_a_valid_minute">Пожалуйста, введите действительную минуту (0-59)</string>
+    <string name="medicine_reminder_updated">Обновлено напоминание о лекарствах!</string>
+    <string name="reminder_successfully_added">Напоминание успешно добавлено</string>
+    <string name="will_you_set_another_reminder_for_this_medication">Будете ли вы устанавливать еще одно напоминание об этом лекарстве?</string>
+    <string name="add">Добавить</string>
+    <string name="please_enter_medicine_name">Пожалуйста, введите название лекарства</string>
+    <string name="please_enter_dosage">Пожалуйста, введите дозировку</string>
+    <string name="please_enter_valid_hour">Пожалуйста, укажите действительный час</string>
+    <string name="please_enter_valid_minute">Пожалуйста, введите действительную минуту</string>
+    <string name="it_s_time_to_take_your_dosage">Пришло время принять вашу дозировку в размере 1$s, 2$s</string>
+</resources>
